@@ -1,0 +1,27 @@
+﻿sequence_id,group,frames,verified_frames,raw_video,width_source,annotation_source,status
+S1,detector_LOO,184,184,D:\数据集\反无人机检测数据集（识别无人机）\无人机\16.mp4,write/dataset/tracks_verified/S1.csv,write/dataset/annotations/S1.csv,ok
+S2,detector_LOO,180,180,D:\数据集\反无人机检测数据集（识别无人机）\无人机\23.mp4,write/dataset/tracks_verified/S2.csv,write/dataset/annotations/S2.csv,ok
+S3,detector_LOO,146,145,D:\数据集\反无人机检测数据集（识别无人机）\无人机\17.mp4,write/dataset/tracks_verified/S3.csv,write/dataset/annotations/S3.csv,ok
+S4,detector_LOO,131,131,D:\数据集\反无人机检测数据集（识别无人机）\无人机\21.mp4,write/dataset/tracks_verified/S4.csv,write/dataset/annotations/S4.csv,ok
+S5,detector_LOO,334,204,D:\数据集\反无人机检测数据集（识别无人机）\无人机\31.mp4,write/dataset/tracks_verified/S5.csv,write/dataset/annotations/S5.csv,ok
+S6,detector_LOO,369,279,D:\数据集\反无人机检测数据集（识别无人机）\无人机\32.mp4,write/dataset/tracks_verified/S6.csv,write/dataset/annotations/S6.csv,ok
+S7,detector_LOO,404,284,D:\数据集\反无人机检测数据集（识别无人机）\无人机\34.mp4,write/dataset/tracks_verified/S7.csv,write/dataset/annotations/S7.csv,ok
+S8,detector_LOO,324,244,D:\数据集\反无人机检测数据集（识别无人机）\无人机\35.mp4,write/dataset/tracks_verified/S8.csv,write/dataset/annotations/S8.csv,ok
+S9,detector_LOO,251,251,D:\数据集\反无人机检测数据集（识别无人机）\无人机\41.mp4,write/dataset/tracks_verified/S9.csv,write/dataset/annotations/S9.csv,ok
+S10,detector_LOO,200,200,D:\数据集\反无人机检测数据集（识别无人机）\无人机\42.mp4,write/dataset/tracks_verified/S10.csv,write/dataset/annotations/S10.csv,ok
+S11,control,360,360,D:\数据集\反无人机检测数据集（识别无人机）\无人机\1无人机.mp4,write/uav_traj.csv,write/dataset/controls_recovered/S11.csv,width recovered; boxes TBD
+S12,control,230,230,D:\数据集\反无人机检测数据集（识别无人机）\无人机\4.mp4,D:\数据集\反无人机检测数据集（识别无人机）\06_接近场景_倒放\v3_field\traj.csv,write/dataset/controls_recovered/S12.csv,width recovered; boxes TBD
+S13,control,159,159,D:\数据集\反无人机检测数据集（识别无人机）\无人机\15_合成_4K_5米高_20到9米_4ms_60fps.mp4,write/results/2026-11-09/95_gapfill/table01_frames.csv,write/dataset/controls_recovered/S13.csv,width recovered; boxes TBD
+44,manual_13,308,308,D:\数据集\反无人机检测数据集（识别无人机）\无人机\44.mp4,,write/dataset/annotations/44.csv,ok (w>2 filtered)
+45,manual_13,105,105,D:\数据集\反无人机检测数据集（识别无人机）\无人机\45.mp4,,write/dataset/annotations/45.csv,ok (w>2 filtered)
+46,manual_13,186,186,D:\数据集\反无人机检测数据集（识别无人机）\无人机\46.mp4,,write/dataset/annotations/46.csv,ok (w>2 filtered)
+a-1,manual_13,201,201,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\a-1.mp4,,write/dataset/annotations/a-1.csv,ok (w>2 filtered)
+b-1,manual_13,360,360,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\b-1.mp4,,write/dataset/annotations/b-1.csv,ok (w>2 filtered)
+c-1,manual_13,371,371,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\c-1.mp4,,write/dataset/annotations/c-1.csv,ok (w>2 filtered)
+d-1,manual_13,482,482,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\d-1.mp4,,write/dataset/annotations/d-1.csv,ok (w>2 filtered)
+e-1,manual_13,238,238,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\e-1.mp4,,write/dataset/annotations/e-1.csv,ok (w>2 filtered)
+f-1,manual_13,264,264,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\f-1.mp4,,write/dataset/annotations/f-1.csv,ok (w>2 filtered)
+g-1,manual_13,287,287,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\g-1.mp4,,write/dataset/annotations/g-1.csv,ok (w>2 filtered)
+h-1,manual_13,360,360,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\h-1.mp4,,write/dataset/annotations/h-1.csv,ok (w>2 filtered)
+i-1,manual_13,360,360,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\i-1.mp4,,write/dataset/annotations/i-1.csv,ok (w>2 filtered)
+j-1,manual_13,361,361,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\j-1.mp4,,write/dataset/annotations/j-1.csv,ok (w>2 filtered)

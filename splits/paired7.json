@@ -1,0 +1,34 @@
+{
+  "description": "Same-frame detector/manual paired windows used in the 511-window analysis",
+  "sequences": [
+    {
+      "sequence": "b-1",
+      "windows": 62
+    },
+    {
+      "sequence": "d-1",
+      "windows": 19
+    },
+    {
+      "sequence": "h-1",
+      "windows": 100
+    },
+    {
+      "sequence": "g-1",
+      "windows": 23
+    },
+    {
+      "sequence": "f-1",
+      "windows": 24
+    },
+    {
+      "sequence": "44",
+      "windows": 163
+    },
+    {
+      "sequence": "c-1",
+      "windows": 120
+    }
+  ],
+  "total_windows": 511
+}

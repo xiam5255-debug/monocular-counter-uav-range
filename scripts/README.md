@@ -1,0 +1,1 @@
+Evaluation code for the 26-sequence benchmark is being consolidated. The repository currently contains the data, labels, splits, and metadata needed to evaluate the predictor branches and the 511 paired windows.
