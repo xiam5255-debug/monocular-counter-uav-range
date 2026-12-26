@@ -1,0 +1,7 @@
+videos/*.mp4
+videos/*.MOV
+*.mp4
+*.MOV
+*.mov
+__pycache__/
+.ipynb_checkpoints/
