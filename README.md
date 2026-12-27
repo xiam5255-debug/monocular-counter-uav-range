@@ -1,4 +1,4 @@
-﻿# Monocular Counter-UAV Range Prediction Dataset
+# Monocular Counter-UAV Range Prediction Dataset
 
 A controlled 4K visible-light benchmark for short-horizon UAV range prediction from box-width trajectories. The dataset was assembled to evaluate the box-width criterion and the lightweight monocular prediction framework in the accompanying ICME 2027 paper.
 
@@ -24,7 +24,7 @@ splits/          loo13.json, paired7.json
 videos/          VIDEO_MANIFEST.csv         (videos are hosted on Zenodo, not Git)
 ```
 
-The 26 MP4 videos (about 1.74 GB) are **not stored in this Git repository** because GitHub rejects files over 100 MiB and the full video set exceeds the ordinary repository budget. The video files are hosted on Zenodo; see `videos/VIDEO_MANIFEST.csv` for the file mapping.
+The 26 MP4 videos (about 1.74 GB) are **not stored in this Git repository** because GitHub rejects files over 100 MiB and the full video set exceeds the ordinary repository budget. The released dataset, including the videos, repository snapshot, annotations, and metadata, is available at **https://doi.org/10.5281/zenodo.25664421**. See `videos/VIDEO_MANIFEST.csv` for the file mapping.
 
 ## Annotation format
 
@@ -58,13 +58,13 @@ or the native `frame,x,y,w,h,...` form documented in the corresponding files. S1
 
 ## Videos
 
-The released benchmark contains exactly the 26 evaluated sequence videos. Full-length acquisition recordings are not part of this release. The videos will be available at the Zenodo DOI linked from the repository release; before the record is published, the video manifest is the authoritative file list.
+The released benchmark contains exactly the 26 evaluated sequence videos. Full-length acquisition recordings are not part of this release. The Zenodo record at **https://doi.org/10.5281/zenodo.25664421** contains the video archive and a snapshot of this repository.
 
 Suggested sequence-video names: `S1.mp4` ... `S13.mp4`, `44.mp4`, `45.mp4`, `46.mp4`, and `a-1.mp4` ... `j-1.mp4`.
 
 ## Citation
 
-If you use this dataset, please cite the accompanying ICME 2027 paper and the Zenodo dataset record.
+If you use this dataset, please cite the accompanying ICME 2027 paper and the Zenodo dataset record (DOI: 10.5281/zenodo.25664421).
 
 ## License
 
@@ -75,4 +75,3 @@ If you use this dataset, please cite the accompanying ICME 2027 paper and the Ze
 ## Version
 
 v1.0.0 — initial release aligned with the ICME 2027 paper.
-
