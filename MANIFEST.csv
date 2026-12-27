@@ -1,27 +1,94 @@
-﻿sequence_id,group,frames,verified_frames,raw_video,width_source,annotation_source,status
-S1,detector_LOO,184,184,D:\数据集\反无人机检测数据集（识别无人机）\无人机\16.mp4,write/dataset/tracks_verified/S1.csv,write/dataset/annotations/S1.csv,ok
-S2,detector_LOO,180,180,D:\数据集\反无人机检测数据集（识别无人机）\无人机\23.mp4,write/dataset/tracks_verified/S2.csv,write/dataset/annotations/S2.csv,ok
-S3,detector_LOO,146,145,D:\数据集\反无人机检测数据集（识别无人机）\无人机\17.mp4,write/dataset/tracks_verified/S3.csv,write/dataset/annotations/S3.csv,ok
-S4,detector_LOO,131,131,D:\数据集\反无人机检测数据集（识别无人机）\无人机\21.mp4,write/dataset/tracks_verified/S4.csv,write/dataset/annotations/S4.csv,ok
-S5,detector_LOO,334,204,D:\数据集\反无人机检测数据集（识别无人机）\无人机\31.mp4,write/dataset/tracks_verified/S5.csv,write/dataset/annotations/S5.csv,ok
-S6,detector_LOO,369,279,D:\数据集\反无人机检测数据集（识别无人机）\无人机\32.mp4,write/dataset/tracks_verified/S6.csv,write/dataset/annotations/S6.csv,ok
-S7,detector_LOO,404,284,D:\数据集\反无人机检测数据集（识别无人机）\无人机\34.mp4,write/dataset/tracks_verified/S7.csv,write/dataset/annotations/S7.csv,ok
-S8,detector_LOO,324,244,D:\数据集\反无人机检测数据集（识别无人机）\无人机\35.mp4,write/dataset/tracks_verified/S8.csv,write/dataset/annotations/S8.csv,ok
-S9,detector_LOO,251,251,D:\数据集\反无人机检测数据集（识别无人机）\无人机\41.mp4,write/dataset/tracks_verified/S9.csv,write/dataset/annotations/S9.csv,ok
-S10,detector_LOO,200,200,D:\数据集\反无人机检测数据集（识别无人机）\无人机\42.mp4,write/dataset/tracks_verified/S10.csv,write/dataset/annotations/S10.csv,ok
-S11,control,360,360,D:\数据集\反无人机检测数据集（识别无人机）\无人机\1无人机.mp4,write/uav_traj.csv,write/dataset/controls_recovered/S11.csv,width recovered; boxes TBD
-S12,control,230,230,D:\数据集\反无人机检测数据集（识别无人机）\无人机\4.mp4,D:\数据集\反无人机检测数据集（识别无人机）\06_接近场景_倒放\v3_field\traj.csv,write/dataset/controls_recovered/S12.csv,width recovered; boxes TBD
-S13,control,159,159,D:\数据集\反无人机检测数据集（识别无人机）\无人机\15_合成_4K_5米高_20到9米_4ms_60fps.mp4,write/results/2026-11-09/95_gapfill/table01_frames.csv,write/dataset/controls_recovered/S13.csv,width recovered; boxes TBD
-44,manual_13,308,308,D:\数据集\反无人机检测数据集（识别无人机）\无人机\44.mp4,,write/dataset/annotations/44.csv,ok (w>2 filtered)
-45,manual_13,105,105,D:\数据集\反无人机检测数据集（识别无人机）\无人机\45.mp4,,write/dataset/annotations/45.csv,ok (w>2 filtered)
-46,manual_13,186,186,D:\数据集\反无人机检测数据集（识别无人机）\无人机\46.mp4,,write/dataset/annotations/46.csv,ok (w>2 filtered)
-a-1,manual_13,201,201,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\a-1.mp4,,write/dataset/annotations/a-1.csv,ok (w>2 filtered)
-b-1,manual_13,360,360,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\b-1.mp4,,write/dataset/annotations/b-1.csv,ok (w>2 filtered)
-c-1,manual_13,371,371,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\c-1.mp4,,write/dataset/annotations/c-1.csv,ok (w>2 filtered)
-d-1,manual_13,482,482,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\d-1.mp4,,write/dataset/annotations/d-1.csv,ok (w>2 filtered)
-e-1,manual_13,238,238,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\e-1.mp4,,write/dataset/annotations/e-1.csv,ok (w>2 filtered)
-f-1,manual_13,264,264,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\f-1.mp4,,write/dataset/annotations/f-1.csv,ok (w>2 filtered)
-g-1,manual_13,287,287,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\g-1.mp4,,write/dataset/annotations/g-1.csv,ok (w>2 filtered)
-h-1,manual_13,360,360,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\h-1.mp4,,write/dataset/annotations/h-1.csv,ok (w>2 filtered)
-i-1,manual_13,360,360,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\i-1.mp4,,write/dataset/annotations/i-1.csv,ok (w>2 filtered)
-j-1,manual_13,361,361,D:\数据集\反无人机检测数据集（识别无人机）\无人机\新数据集\j-1.mp4,,write/dataset/annotations/j-1.csv,ok (w>2 filtered)
+path,bytes,sha256
+.gitattributes,19,d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c
+.gitignore,77,75629de1b955ba4b5f55c41d93c3a1d48a78678b3635afa043b25a6b1b86de65
+annotations/detector/S1.csv,5992,07e98442b68722daa445d1a88d8099a07731e1dfe67c6f476ef66ab809b3a4a1
+annotations/detector/S10.csv,6288,8e9c714b8a580e8506f493e5d49bb74b30238e00b924ca02f3127553a0000f91
+annotations/detector/S2.csv,5774,09b0fbde65b1ae6e7c38d8518610f5c890922e8f4ac26936f4be09108fd04c09
+annotations/detector/S3.csv,4699,1418f7068459935fc07b89e124a8ee36f8299f3787ef5d88cc98c8f2c2269db8
+annotations/detector/S4.csv,4133,fb14e723bb0a8a38d2092c1afb12071974609e5b65566a22ca5891da16d9d4a7
+annotations/detector/S5.csv,6195,06930da140e80f3f5627706a58eb3ed57e5e3cea87abecac1c8e776920e31204
+annotations/detector/S6.csv,9061,0d0ad0fb8a77f9f2dc453a9f7328e87d1ee22ae17872cc1b5c0ebec2f6153d1d
+annotations/detector/S7.csv,9305,cd9277a364e8e044a4f5a5047f0c156e6c196417e54cbb96c314d37a2f2a424c
+annotations/detector/S8.csv,8092,906c62af5b9b6dcf5fc35ef4a3b15da7b962205b6a3fee43e1c0536400e22b66
+annotations/detector/S9.csv,8032,cb592fa15a6ec6ec3eb57ab5c10b7cbd51d68a0baf0285d8af0979ea67e641ea
+annotations/manual/44.csv,10605,0c8132a7db907243b9ad23f7d4e978e09d4c128d5f55ff37ee2894a6e051f04e
+annotations/manual/45.csv,3566,ecc4d14b3a3c913b805340e885fcf42483c1ed6606b9bd76e17c75f77093cd5c
+annotations/manual/46.csv,6291,4c80833490b0200aa950de25edb9d121b055fdeeb473b7a8101461ffde197ec3
+annotations/manual/a-1.csv,6751,4ca04988c43df8d1328933d7cf930d8ccb2bf7b33cf8cc6d7791a6cc2c9b4de0
+annotations/manual/b-1.csv,12246,1e420072076be342df21fd263fa0ca52aa7a453104083db3212f3ed93b82cc17
+annotations/manual/c-1.csv,12362,9627be0452775f5a0fa39496fbf20c36a92ffd4ac17ab1a1b6e2035ce4be3b69
+annotations/manual/d-1.csv,15451,1ae379e186ae133e8e7e7f57b4081f510d05f69fe4166f3f18109a89768de35e
+annotations/manual/e-1.csv,7593,ff13814fb58ce18c9e9a5fac2672ecb604abed3db247a79426a143fb96682ba6
+annotations/manual/f-1.csv,8613,effe29fbdb3e8170d3f652b80b6e2e0632dcba79a906415fcbf740df95fadd23
+annotations/manual/g-1.csv,9638,4ae88b360bf76b51a4912032b69df45e8bbc438f42fe092d892b8fe59fdbefa9
+annotations/manual/h-1.csv,11218,7b9c16190338673384c15aaab68350db4e752afcfa63e0996ef33b8866fc9443
+annotations/manual/i-1.csv,11877,9f995c60e8a66f21b16fda878318039ad3dd6d37bc09f45911bf8dd21158c482
+annotations/manual/j-1.csv,11473,b71c4f0260eb33ab97b916b2f72514a8dbf90d7befba711fe324bdf741de62fd
+CHANGELOG.md,941,81d675c5b813ad989c1165f94cfe254b5870d7d4cf09fd287b26592537a19753
+CITATION.cff,261,d952262aedf5912c43eb97a73c482d0d4ed72bb26cdfa7b2f8d87934bac5dbd4
+controls/README.md,761,1eb3c9cddaa23aa102a43bf107e808662d71484c33c01a0d988efbe3f49f31c7
+controls/S11.csv,6820,562bd12ee8442017d36849b53e7bd3736cc6c45b46d41b9add95e791f140ead0
+controls/S12.csv,4665,bd3683fc1036f7f23bf1b25682fecbd130d8900663f434395e240ea856b7f69a
+controls/S13.csv,1332,e72a027850a4482305e208057aeb4c0d1c9ab7524679010242ebdc43ad36ed93
+controls/source/S11.csv,1309,6f855102c4dd81a12ec264c6113917e8514ed039666d12770a181bd55f02e36d
+controls/source/S12.csv,840,c412b220312c5c09e2cb4ced5fc1e91217ca9af9c72264bf9fea73bdcbf49a46
+controls/source/S13.csv,1209,81a1eab4c24f93fdab4807a5c9cf09a5983c7bac73a798bf5f4ade633112ae2f
+detections/44.csv,14744,2ebdd5b10ec77d582f566024040b96db8d5a5f208664037d21188c01b31a150b
+detections/45.csv,5162,2fcf5157272b682b5abf3794e07d13de53f2cdcdc6e8f7efe0a44ea97840cb19
+detections/46.csv,8582,0be10af5da44d28044ed571b96657565f5144cc2c95dd16542ebadb569ce6c30
+detections/a-1.csv,3433,4d6752c1496c418f93639bfaaf8bcdf6686ab96ac3a1131775413f92ba5ef1bc
+detections/b-1.csv,11791,7811faa6482b03ec1a0938932e31c1ac1fb4202f0bcc49bce97ee9e9014e4890
+detections/c-1.csv,15047,221cab79367600b536a91459637e5adca3600239049638bffa626d6dcf6c579c
+detections/d-1.csv,21146,8a22b8f76b5fa98adecfa8cec5f49360bc0e5c1093aaa025c070dc7898ff3ea3
+detections/e-1.csv,10363,d1e95da70815acde7520e458614b74aa60cb380fdc7a8867c5f427b774e0389a
+detections/f-1.csv,11494,1cc4c9c44d28e27e8da2efb5173629c762d65871be9fb19c0af6476a9df92d62
+detections/g-1.csv,11576,6db42a3afc8efb8649a92942190833dadae45058769b1bf3f504ce1a1eb8b0a6
+detections/h-1.csv,16580,e275bf1ef5533c728046b1807db1475797fe1801a16562bc43aa22081a8b881e
+detections/i-1.csv,10288,73328a55b15a3207f9dc28f95fc6cacf4560a8eb829e0d8c605fad4b0533be2c
+detections/j-1.csv,9549,03bb732fee1006f8e96e84a8f6750f71dbf4d8877cd95d0ba7f451aff924277a
+detections/S2.csv,8225,eeeee93a18f0bd9b4345b4e8de2698d012803f31d7d6a4211b1b5209e97fe6fb
+extras/S3_archived_endpoint.csv,31,960eb8b9b945628d7c6c0cd98e3ef6e3afcbe08ac89b9ea93608d5e7d38c5e17
+extras/smoothed/S1.csv,5039,303b8b9e891efbd5de9ca545a9336d8961b536c3eee2c3d17cd549a790421535
+extras/smoothed/S10.csv,5359,1d0e076a84b6d5cbc3ea030bb8bf501cf31a7cd4de3a360a707b9c7dbc30a4a4
+extras/smoothed/S2.csv,4762,9e2bf7fc09b794ace9f56d738792d81a3d79f58758b552a3ff68353c75960939
+extras/smoothed/S3.csv,3942,862c35464ef48e76c27c3767dfb80d313ba4ddde4e73633e7c624dc6c659158b
+extras/smoothed/S4.csv,3398,482eb78d654b7b3fb1f84d041d9119b9c67aa20c0211ab869829a5e31949fcfc
+extras/smoothed/S5.csv,8753,69f7570e9d41cfba33047893ebd0dd5d6497f8c51f57db076757e288657d8cd5
+extras/smoothed/S6.csv,7927,49714bd52412d3851358799f32dacb1a9d12dd8395dd289255f39555dd5f877f
+extras/smoothed/S7.csv,11238,b1ac49294f9545d9651de156bc9d6f3086365f5b88e9ef3df8b2414eced9ca8c
+extras/smoothed/S8.csv,9126,57d9240b7b34b427527c93e49c6c342f0d017ba233902238e5fc589998f93963
+extras/smoothed/S9.csv,6677,1050f7ae928cdebc6ac0f151f70cebcc2dbcaf06782e9d05bf0d24c13fe2732b
+LICENSE,1082,988a4842124dc619f773110630b65e7ac095c4e58c112c36ae1a9bbf06153160
+LICENSE-DATA.md,294,ac47ea874007523cac105e6a8ad25e811a1deab7d6ae0a863943d0f5f938f681
+metadata/calibration.json,500,92f934b5d66ab409d77b54fa20df59d114e5bab924b0ccdd793182e6a9b5f175
+metadata/sequence_summary.csv,858,4237b217cc9ca00a6a7f8adcd94dcde3d0a06b6ec4065a1f5de8eef97a7f2cec
+metadata/stats_s1_s10.json,1054,f236202041eb6214eafaaf778b80564a0370f9ef1b2c635c4da33c8331e6879f
+PROTOCOL.md,5968,1f2f4682b4c1a1d2fe6ab0b4ce2efe8d990c252eeccb99cc95902224b510fe86
+README.md,3981,1995d957a77d42f3221a253f874c86a82e21e138ee26c951699f8e462561a21b
+requirements.txt,27,b1f7fdbf42b8fa6948d719efef011e9b1665e6fe20dd6046b27a0ca58443b941
+results/loo.csv,1600,874dbb3002800e68373db64f231b1e36da0173b252c5c5646474bebbc79df917
+results/loo_without_s3_endpoint.csv,1608,d19df68333a21bb35e6fe2fd08cd34bb35aabc42645f0600d493365fd30be532
+results/noise.csv,12037,f306fd757166e5a7e39cb652dddd2151722edc66f11c1113c3fc140bd7bbafc7
+results/range_bins.csv,514,2c73e32b130c465dce57bfc21574d4b9bea1bb463f2f145621003c0760ec67ba
+results/speed.csv,437,e02a050dddcacb47ea6d797d4feeb73a0c984424de610f07e76d986000de9d18
+results/tolerance.csv,1236,48824759d3762515c175fc2d9778f8cfae11b8bf2f9204d45eeb9e996b4b0d57
+scripts/evaluate.py,11089,9f1f3c0d96526422be45ff1687161231efb2ff0dc41c91a6e52856760a736613
+scripts/README.md,1313,5d22edf1b4453dcf1e1ec3bd5aa4da4628a45c1991a0b1afa2204aec3bc6fe32
+scripts/train.py,4974,6354a37d86e28fcaef2a24c2ea76d93bc0624095e08d1d0b708e4195c7ba09ac
+splits/loo13.json,214,8a8076182510c58c21637c06bd166f98f76f7f294f80b2d8e64bc9949b86922d
+splits/manual_windows.csv,185700,05927e086dcb74296bb32c179ffd8ac3d8b37310c42b6807bc555d90edb7f65a
+splits/paired7.json,550,4e2678eeb09ef6913051e40e2189f58a602b1b7c9e6ff941766635baa2aba59f
+splits/paired_windows.csv,74879,ca1763dbe0bdd0dcf68d9d693873651c7b7bfc4c53499a833e87332af5b7494f
+splits/s2_gate.csv,4771,cba5c22f0728164298102372b34a7056c8ab25ebfbf92167f7cd725e411ffee0
+tracks/S1.csv,5038,f8831a55693fefad8b747d02d6610f566be463e2131c02d05e077b930547a306
+tracks/S10.csv,5359,0abc4bbbd452da739a133935060711246c6fc4d9e490015f8bdee07792e39ea4
+tracks/S2.csv,4764,9ab4b91e90512a51d1e44fef32fd4322344f6a246721af52df8321cbdc9f93a2
+tracks/S3.csv,3939,9eb99b82d69a853c59e151e8a9fe0c961db4bc6b9ec0b640507f8ee25465f73d
+tracks/S4.csv,3398,d54ef478276f4959f322eba04dfa9d464372b865a77af2c92aa1826d45923ef2
+tracks/S5.csv,8757,0925da60550deb118e24c8d296d970e152df8296acd48e4d6b4354768ce69c1a
+tracks/S6.csv,7928,270c37455b67910265c22ced25c0d862aceacd7f50e57e6e4f57eba29f7dc040
+tracks/S7.csv,11238,e1d5eb439791e9c5d75051b1742cd699da8d6ec92291c130cbee281b9d8baf57
+tracks/S8.csv,9129,72c3cc4e7640f3103273e750e3ab5915d31a4edbebbc0aacb99a504272bf2672
+tracks/S9.csv,6678,a5ac2821ce9d2cf0823bad08c8b0dd3b57fa0d4a19b97c1281a0db0e3ec00dc0
+videos/README.md,468,dc46f2b359814029aaf44d8b8c0eacb4338afb785d3e28b1f2aeda5df753397d
+videos/VIDEO_MANIFEST.csv,2782,ae444b7cb1a84ca185b8146a1cdc398bc1ecd6771f4ef6d1e1cbbb2843d3d5c6

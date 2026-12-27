@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this dataset, please cite the accompanying paper and the Zenodo record."
+message: "Cite the dataset and specify the version used."
 title: "Monocular Counter-UAV Range Prediction Dataset"
-version: "1.0.0"
+version: "1.1.0"
 type: dataset
 authors:
   - name: "Anonymous ICME Submission"
 license: CC-BY-4.0
-doi: 10.5281/zenodo.25664421
+doi: "10.5281/zenodo.25664420"

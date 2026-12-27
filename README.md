@@ -1,77 +1,54 @@
 # Monocular Counter-UAV Range Prediction Dataset
 
-A controlled 4K visible-light benchmark for short-horizon UAV range prediction from box-width trajectories. The dataset was assembled to evaluate the box-width criterion and the lightweight monocular prediction framework in the accompanying ICME 2027 paper.
+**Version 1.1.0** · [Video archive and all versions](https://doi.org/10.5281/zenodo.25664420) · [Evaluation protocol](PROTOCOL.md)
 
-## At a glance
+This release connects each result to the box-width series, video frame indices and evaluation protocol used for the paper. It covers short-horizon prediction from monocular video of an approaching UAV. The MP4 files remain byte-identical to the original video release. The annotation and evaluation files in this version supersede the original snapshot.
 
-- **26 evaluation sequences, 7,155 frames**
-- **13 detector-track sequences**: S1-S10 (2,523 frames; 2,103 manually verified) plus controls S11-S13 (749 frames)
-- **13 manual-annotation sequences**: 44, 45, 46 and a-1 ... j-1 (3,883 frames after the w > 2 px filter; 3,941 frames before filtering)
-- **4K 60 fps** for the main sequences; S11/S12 are legacy control clips resampled to 60 fps for width-sequence evaluation
-- **511 same-frame paired windows** from b-1, d-1, h-1, g-1, f-1, 44 and c-1
-- Only a monocular visible-light camera is required; no radar or LiDAR
+## Data coverage
 
-## Repository layout
+| Group | Videos | MP4 frames | Analysis samples | Purpose |
+|---|---:|---:|---:|---|
+| S1–S10 | 10 | 2,523 | 2,381 | Recorded tracks for leave-one-sequence-out (LOO) evaluation |
+| S11–S13 | 3 | 550 | 749 | Two resampled trajectories and a synthetic control |
+| 44, 45, 46 and a-1 through j-1 | 13 | 7,169 | 3,883 | Range analysis on manual boxes |
+| Total | 26 | 10,242 | 7,013 | See [sequence counts](metadata/sequence_summary.csv) |
 
-```text
-annotations/
-  manual/        44, 45, 46, a-1 ... j-1   (manual per-frame boxes)
-  detector/      S1 ... S10                 (detector boxes after manual verification)
-tracks/          S1 ... S10                 (verified width/track sequences)
-controls/        S11, S12, S13              (width trajectories for controls)
-metadata/        calibration.json, stats_s1_s10.json, sequence_summary.csv
-splits/          loo13.json, paired7.json
-videos/          VIDEO_MANIFEST.csv         (videos are hosted on Zenodo, not Git)
+Samples include resampled widths. They must not be interpreted as distinct source frames, independent trials or a count of verified labels. The 2,381 recorded-track samples include one flagged historical S3 endpoint. The 13 manual sequences contain 3,941 annotation rows before width filtering. Seven yield 511 same-frame windows. All windows overlap by design.
+
+## Run the checks
+
+Use Python 3.12 with NumPy. No videos, detector weights, network connection or GPU are needed for the numerical checks.
+
+```sh
+python -m pip install numpy
+python scripts/evaluate.py --out ../recomputed
 ```
 
-The 26 MP4 videos (about 1.74 GB) are **not stored in this Git repository** because GitHub rejects files over 100 MiB and the full video set exceeds the ordinary repository budget. The released dataset, including the videos, repository snapshot, annotations, and metadata, is available at **https://doi.org/10.5281/zenodo.25664421**. See `videos/VIDEO_MANIFEST.csv` for the file mapping.
+To check downloaded MP4 files, add `--videos PATH_TO_VIDEO_DIRECTORY`. The video manifest uses relative names. If using the original video ZIP, point to its extracted `videos` directory. The smaller repository bundle is sufficient for all trajectory experiments.
 
-## Annotation format
-
-`annotations/manual/*.csv` and `annotations/detector/*.csv` use:
-
-```text
-frame,x1,y1,x2,y2,verified
+```sh
+python -m pip install -r requirements.txt
+python scripts/train.py loo --out ../loo.csv
+python scripts/train.py noise --out ../noise.csv
+python scripts/train.py loo --corrected --out ../loo_without_s3_endpoint.csv
 ```
 
-- `frame` is zero-based within its sequence;
-- `x1,y1,x2,y2` are pixel coordinates in the 4K frame;
-- `verified=1` denotes a manually verified box;
-- one manual sequence contains 3,941 rows; the paper reports 3,883 after retaining widths greater than 2 px.
+The first check recomputes the deterministic metrics, inspects the recorded model outputs and checks file hashes. The training commands rerun the neural models. Their results can vary across numeric libraries and hardware. See [training details](scripts/README.md).
 
-`tracks/*.csv` and `controls/*.csv` are width sequences:
+## Paper to files
 
-```text
-frame,w
-```
+| Paper result | Files | Reproduced values |
+|---|---|---|
+| Fig. 1 | `annotations/manual/g-1.csv` | First width over 117 px in frames 175–210 at frame 205 |
+| Fig. 2(c) | `tracks/`, `controls/`, `extras/S3_archived_endpoint.csv`, `results/loo.csv` | Constant 30.5%, reciprocal 14.6%, MLP 14.4% |
+| Fig. 2(d), Table 4 | `detections/`, `splits/paired_windows.csv` | 511 windows, 10.5% and 3.6% median errors |
+| Figs. 3–4 | `detections/S2.csv`, `splits/s2_gate.csv` | Frames 56–91 predict 191.2 px at frame 151, or 6.88 m |
+| Fig. 5 | `tracks/S5.csv` through `S8.csv`, `results/speed.csv` | Time compression by factors 1, 2, 3 |
+| Fig. 6 | `splits/manual_windows.csv`, `results/range_bins.csv`, `results/tolerance.csv` | 2,532 windows, 55.2% and 14.9% within 10% |
+| Table 3 | `results/noise.csv` | Separate MLP and GRU experiment at three test noise levels |
 
-or the native `frame,x,y,w,h,...` form documented in the corresponding files. S11 is the mountain control (from the legacy `1无人机` recording, reversed and resampled), S12 is the terrace control (from the `v3_field` sequence, resampled), and S13 is the synthetic constant-speed sequence.
+## Scope and reuse
 
-## Evaluation protocol
+The sample is a controlled selection of clips with usable observation intervals. Full acquisition recordings and discarded clips are outside the release. The original source-to-clip editing log is incomplete. The results describe the evaluated sequences and should not be interpreted as an unbiased field detection rate. The scope is trajectory-level evaluation. Detector training, detector weights, independent laser range truth and camera-specific timing tests are outside this package.
 
-- Input: a 36-frame (0.6 s) box-width window;
-- Lead: 60 frames (1 s);
-- Thirteen-fold leave-one-sequence-out protocol over S1-S13 as listed in `splits/loo13.json`;
-- Prediction branches: constant width, reciprocal-width extrapolation, and the learned width-sequence predictor;
-- The same-frame control uses 511 paired detector/manual windows over the seven sequences listed in `splits/paired7.json`;
-- Valid width windows require positive box widths; manual-sequence analysis filters out widths <= 2 px.
-
-## Videos
-
-The released benchmark contains exactly the 26 evaluated sequence videos. Full-length acquisition recordings are not part of this release. The Zenodo record at **https://doi.org/10.5281/zenodo.25664421** contains the video archive and a snapshot of this repository.
-
-Suggested sequence-video names: `S1.mp4` ... `S13.mp4`, `44.mp4`, `45.mp4`, `46.mp4`, and `a-1.mp4` ... `j-1.mp4`.
-
-## Citation
-
-If you use this dataset, please cite the accompanying ICME 2027 paper and the Zenodo dataset record (DOI: 10.5281/zenodo.25664421).
-
-## License
-
-- Code: MIT (`LICENSE`)
-- Dataset annotations and released sequence videos: CC BY 4.0 (`LICENSE-DATA.md`)
-- Third-party datasets used during development are not included and keep their own licenses.
-
-## Version
-
-v1.0.0 — initial release aligned with the ICME 2027 paper.
+Data and released videos are under [CC BY 4.0](LICENSE-DATA.md). Evaluation code is under [MIT](LICENSE). Cite the dataset version and the [persistent record](https://doi.org/10.5281/zenodo.25664420). See [changes since v1.0.0](CHANGELOG.md).

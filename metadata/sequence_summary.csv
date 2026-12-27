@@ -1,27 +1,27 @@
-﻿sequence_id,group,frames,verified_frames,note
-S1,detector_LOO,184,184,S1-S10 recorded
-S2,detector_LOO,180,180,S1-S10 recorded
-S3,detector_LOO,146,145,S1-S10 recorded
-S4,detector_LOO,131,131,S1-S10 recorded
-S5,detector_LOO,334,204,S1-S10 recorded
-S6,detector_LOO,369,279,S1-S10 recorded
-S7,detector_LOO,404,284,S1-S10 recorded
-S8,detector_LOO,324,244,S1-S10 recorded
-S9,detector_LOO,251,251,S1-S10 recorded
-S10,detector_LOO,200,200,S1-S10 recorded
-S11,control,360,360,S11 control (mountain); width sequence
-S12,control,230,230,S12 control (terrace); width sequence
-S13,control,159,159,S13 control (synthetic constant-speed); width sequence
-44,manual,308,308,manual box/w sequence
-45,manual,105,105,manual box/w sequence
-46,manual,186,186,manual box/w sequence
-a-1,manual,201,201,manual box/w sequence
-b-1,manual,360,360,manual box/w sequence
-c-1,manual,371,371,manual box/w sequence
-d-1,manual,482,482,manual box/w sequence
-e-1,manual,238,238,manual box/w sequence
-f-1,manual,264,264,manual box/w sequence
-g-1,manual,287,287,manual box/w sequence
-h-1,manual,360,360,manual box/w sequence
-i-1,manual,360,360,manual box/w sequence
-j-1,manual,361,361,manual box/w sequence
+sequence_id,group,video_frames,annotation_rows,verified_rows,analysis_samples
+S1,detector_LOO,184,184,184,184
+S2,detector_LOO,180,180,180,172
+S3,detector_LOO,146,146,145,145
+S4,detector_LOO,131,131,131,126
+S5,detector_LOO,334,204,204,324
+S6,detector_LOO,369,279,279,279
+S7,detector_LOO,404,284,284,398
+S8,detector_LOO,324,244,244,324
+S9,detector_LOO,251,251,251,237
+S10,detector_LOO,200,200,200,192
+S11,control,210,0,0,360
+S12,control,181,0,0,230
+S13,control,159,0,0,159
+44,manual_13,320,320,320,308
+45,manual_13,407,107,107,105
+46,manual_13,196,196,196,186
+a-1,manual_13,944,201,201,201
+b-1,manual_13,636,360,360,360
+c-1,manual_13,940,371,371,371
+d-1,manual_13,695,482,482,482
+e-1,manual_13,776,239,239,238
+f-1,manual_13,276,276,276,264
+g-1,manual_13,308,308,308,287
+h-1,manual_13,440,360,360,360
+i-1,manual_13,603,360,360,360
+j-1,manual_13,628,361,361,361

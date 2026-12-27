@@ -1,11 +1,9 @@
-# S11-S13 控制序列恢复文件
+# Controls
 
-由旧会话脚本 `_sot_tools/loo13_verified.py` 的加载逻辑恢复：
+The source subdirectory preserves input widths and the original trajectory indices. The top-level files use consecutive sample indices on the 60 Hz evaluation grid. Missing values are linearly interpolated. The archived preprocessing treats the ordered observations as a series and uses evenly spaced sample positions including both endpoints.
 
-- S11 = 1无人机.mp4；宽度来自 `uav_traj.csv`，倒序后按 30→60 fps 重采样，360 帧。
-- S12 = 4.mp4；宽度来自 `06_接近场景_倒放/v3_field/traj.csv`，按 30→60 fps 重采样，230 帧。
-- S13 = 15.mp4（合成匀速）；宽度来自 `results/2026-11-09/95_gapfill/table01_frames.csv` 的 `测得宽px`，159 帧。
+- S11 reverses the 180-row trajectory and resamples 30 Hz to 60 Hz (360 values).
+- S12 resamples 115 ordered measurements to 230 values. The source frame IDs have gaps. The historical interpolation uses the observation order.
+- S13 is a synthetic constant-velocity control with 159 measured widths. It is not an independently recorded flight.
 
-三组合计 360+230+159=749 帧，和论文 `3 段对照 749 帧` 一致。
-
-这些是控制序列的宽度轨迹；若需公开，建议同时附上其原视频 1无人机.mp4、4.mp4、15.mp4。
+Control sample indices are distinct from the MP4 frame IDs.
